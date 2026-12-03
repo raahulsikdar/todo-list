@@ -1,0 +1,114 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #0f0c29,
+        #302b63,
+        #24243e
+    );
+
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 450px;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.10);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+/* Heading design */
+
+h1 {
+    text-align: center;
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 12px;
+
+    background: linear-gradient(
+        90deg,
+        #ffffff,
+        #c084fc,
+        #60a5fa
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    text-align: center;
+    color: #d1d5db;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+/* Input design */
+
+form {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 13px;
+    border-radius: 8px;
+    border: 1px solid #a78bfa;
+    outline: none;
+    background: rgba(255,255,255,0.9);
+    font-size: 14px;
+}
+
+/* Button design */
+
+button {
+    padding: 12px 18px;
+    background: linear-gradient(90deg, #8b5cf6, #6366f1);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #8b5cf6;
+}
+
+/* Task list */
+
+ul {
+    margin-top: 25px;
+}
+
+li {
+    list-style: none;
+    background: rgba(255,255,255,0.95);
+    color: #22223b;
+    padding: 14px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+li:hover {
+    transform: translateX(5px);
+    background: #ddd6fe;
+}
