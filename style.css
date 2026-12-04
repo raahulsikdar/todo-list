@@ -20,6 +20,27 @@ body {
     align-items: center;
 }
 
+@media (max-width: 600px) {
+    .container {
+        width: 100%;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    input, button {
+        width: 100%;
+        padding: 12px;
+        margin: 5px 0;
+    }
+
+    body {
+        padding: 10px;
+    }
+}
+
 .container {
     width: 450px;
     padding: 35px;
