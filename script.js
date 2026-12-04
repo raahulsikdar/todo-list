@@ -1,6 +1,3 @@
-
-let arr = [];
-
 function handlesubmit(event) {
 
     event.preventDefault();
